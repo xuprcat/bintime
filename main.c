@@ -16,8 +16,8 @@ void bin(unsigned int num,char zero[],char one[],char sep[]){
 }
 int main(int argc, char *argv[]){
 
-  unsigned long long unixtime , bintime , oldbintime, oldtime;
-  unsigned long since00,hrs,mins,secs,out;
+    unsigned long unixtime, bintime, oldbintime, oldtime;
+    unsigned long since00,hrs,mins,secs,out;
     unixtime = time(0);
     since00 = unixtime%86400;
     bintime = (since00 << 16) / 86400;
@@ -26,7 +26,7 @@ int main(int argc, char *argv[]){
         bin(bintime,argv[1],argv[2],argv[3]);
       }
       else{
-        bin(bintime,".","|"," ");
+        bin(bintime,"0","1"," ");
       }
       printf("\n");
       oldtime = time(0);
