@@ -19,4 +19,5 @@ bintime [zero] [one] [seperator]
 
 ## Reading
 This binary clock represents the time of the day in fractions of the day, so the first bit is 12hrs, the second is 6hrs, the third is 3hrs, and so on. So `1010 0000 0000 0000` will be 12hrs + 3hrs = 15:00
+
 See also <https://en.wikipedia.org/wiki/Hexadecimal_time>
